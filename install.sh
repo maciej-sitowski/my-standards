@@ -7,6 +7,8 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # Works for both files and directories.
 declare -A LINKS=(
   ["$REPO_DIR/.bash_aliases"]="$HOME/.bash_aliases"
+  ["$REPO_DIR/.bash_aliases.d"]="$HOME/.bash_aliases.d"
+  ["$REPO_DIR/.bashrc"]="$HOME/.bashrc"
 )
 
 link_path() {
